@@ -1,0 +1,43 @@
+HERRAMIENTAS DE CORTE - MODELOS STEP (Tecnología Mecánica 0335, Unidad 3)
+=========================================================================
+
+Cómo abrirlos en SolidWorks
+  Archivo > Abrir > tipo "STEP AP203/214 (*.step)". Cada archivo se abre como ENSAMBLE con componentes con nombre y color.
+  Si pregunta, elegir "Importar como ensamble" y aceptar la creación de sólidos y superficies.
+
+Qué trae cada ensamble
+  Herramienta / Plaquita_metal_duro / Inserto_soldado_metal_duro   sólido de la herramienta
+  Sup_desprendimiento                                               superficie de desprendimiento (por donde sale la viruta)
+  Sup_incidencia_principal                                          superficie de incidencia (frente al filo principal)
+  Sup_incidencia_secundaria                                         superficie de incidencia secundaria (frente al filo secundario)
+  Radio_de_punta / Plano_de_punta / Rompevirutas                    según el modelo
+  Plano_de_referencia_3   paralelo a la base, por la punta, a la altura del eje de la pieza
+  Plano_de_filo_2         contiene el filo principal y es perpendicular al de referencia
+  Plano_de_definicion_1   perpendicular al filo, en él se miden alfa, beta y gamma
+  Pieza                   pieza torneada (semitransparente), con el escalón que deja la herramienta
+  (Multifilo: Faja_guia, Canal_helicoidal, Segundo_destalonado, Espacio_entre_dientes, Chaflan_de_entrada,
+   Dientes_de_calibrado)
+
+  Las superficies están separadas 0,01 mm del sólido para que se vean de color propio; se ocultan o muestran
+  desde el árbol. Unidades: mm. Ejes: X = eje de la pieza, Z hacia arriba (vc hacia -Z), mango según -Y.
+
+Cómo medir los ángulos en SolidWorks
+  Herramientas > Evaluar > Medir: clic en Sup_desprendimiento y en Plano_de_referencia_3 da gamma en el plano
+  de definición sólo si lambda = 0; para medirlo bien, hacer un Croquis sobre Plano_de_definicion_1 y
+  usar "Línea de intersección" con la herramienta: en ese croquis se ven alfa, beta y gamma (alfa+beta+gamma = 90).
+  kappa, kappa' y epsilon se ven en un croquis sobre Plano_de_referencia_3 (kappa+epsilon+kappa' = 180).
+
+Valores de cada modelo (grados)
+  01 Cuchilla HSS sólida ............. alfa 8, gamma 13, beta 69, lambda 0, kappa 60, kappa' 35, epsilon 85, r 1 mm
+  02 HSS con rompevirutas ............ igual que 01 + escalón e_n 0,4 / l_n 3 / profundidad 0,5 mm (clase 03)
+  03 lambda positivo ................. alfa 8, gamma 13, lambda +8, kappa 45, kappa' 45, r 0,8
+  04 Inserto soldado de metal duro ... alfa 6, gamma -6, lambda -6, kappa 75, kappa' 15, r 0,8
+  05 Plano de punta (TP3 ej. 3) ...... alfa 8, gamma 12, kappa 60, kappa' 30, kappa1 7, b = 1,25 mm
+  06 Portaherramientas PCLNR 2020 K12 + plaquita CNMG 120408 (negativa: inclinada -6/-6 en el asiento)
+  ISO 1 a 9 + cuchilla de forma (roscar 60): las cuchillas ISO de la clase, con su mango y posición.
+  MULTI: fresa de dientes rectos (z 12, alfa 8, gamma 12), hoja de sierra (alfa 35, gamma 2), escariador recto
+         (z 6, chaflán 45), brocha del TP3 (subida por diente exagerada x8 para que se vea), broca helicoidal
+         (D 12, 2 sigma = 118, hélice 30, destalonado 10 con afilado de 4 facetas).
+
+Origen: los sólidos salen de la misma geometría que el visor web (Herramientas_de_corte_3D.html), así que
+coinciden con lo que se ve y se mide ahí.

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Si usás este material, citalo así."
+title: "Herramientas de corte en 3D"
+type: software
+authors:
+  - family-names: Aloisio
+    given-names: Lucas
+    affiliation: "Universidad Nacional de Río Cuarto (estudiante)"
+version: 2.0.0
+date-released: 2026-12-20
+license: MIT
+url: "https://rupertin123.github.io/herramientas-de-corte-3d/"
+repository-code: "https://github.com/rupertin123/herramientas-de-corte-3d"
+keywords: [mecanizado, herramientas de corte, viruta, educación, ingeniería mecánica, three.js]

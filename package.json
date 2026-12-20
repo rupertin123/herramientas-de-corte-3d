@@ -1,0 +1,2 @@
+{ "name": "herramientas-de-corte-3d", "version": "2.0.0", "description": "Visor 3D interactivo de geometría de herramientas de corte, viruta, fuerzas y problemas de mecanizado", "author": "Lucas Aloisio", "license": "MIT", "private": true,
+  "scripts": { "build": "python3 build.py" }, "dependencies": { "three": "0.170.0" }, "devDependencies": { "esbuild": "^0.24.2" } }
